@@ -1,0 +1,70 @@
+.shop-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-lg);
+}
+
+.shop-coins {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: var(--accent-gold);
+    padding: var(--space-sm) var(--space-md);
+    background: rgba(251, 191, 36, 0.08);
+    border-radius: var(--radius-full);
+    border: 1px solid rgba(251, 191, 36, 0.2);
+}
+
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: var(--space-md);
+}
+
+.shop-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-sm);
+    text-align: center;
+    padding: var(--space-xl);
+    border: 2px solid transparent;
+    transition: all var(--transition-base);
+}
+
+.shop-item:hover {
+    border-color: var(--rarity-color);
+}
+
+.shop-owned {
+    opacity: 0.6;
+}
+
+.shop-expensive {
+    opacity: 0.7;
+}
+
+.shop-item-icon {
+    font-size: 2.5rem;
+}
+
+.shop-item-name {
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.shop-item-desc {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.shop-item-rarity {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+}

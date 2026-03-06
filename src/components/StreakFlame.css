@@ -1,0 +1,46 @@
+.streak-flame {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.streak-emoji {
+    font-size: 1.4rem;
+    transition: transform var(--transition-bounce);
+}
+
+.streak-active .streak-emoji {
+    animation: float 2s ease-in-out infinite;
+}
+
+.streak-count {
+    font-family: var(--font-display);
+    font-weight: 800;
+    color: var(--accent-gold);
+    line-height: 1;
+}
+
+.streak-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+}
+
+.streak-flame-sm .streak-emoji {
+    font-size: 1rem;
+}
+
+.streak-flame-sm .streak-count {
+    font-size: 0.9rem;
+}
+
+.streak-flame-md .streak-count {
+    font-size: 1.3rem;
+}
+
+.streak-flame-lg .streak-emoji {
+    font-size: 2rem;
+}
+
+.streak-flame-lg .streak-count {
+    font-size: 2rem;
+}

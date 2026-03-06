@@ -1,0 +1,74 @@
+.navbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 6px 0 max(6px, env(safe-area-inset-bottom));
+    background: rgba(10, 10, 26, 0.92);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-top: 1px solid var(--border-subtle);
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 6px 14px;
+    border-radius: var(--radius-md);
+    color: var(--text-muted);
+    transition: all var(--transition-base);
+    text-decoration: none;
+    position: relative;
+}
+
+.nav-item:hover {
+    color: var(--text-secondary);
+}
+
+.nav-active {
+    color: var(--accent-purple-light) !important;
+}
+
+.nav-active .nav-icon-wrap {
+    background: rgba(139, 92, 246, 0.15);
+    border-radius: var(--radius-full);
+    padding: 4px 16px;
+}
+
+.nav-icon-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 16px;
+    transition: all var(--transition-base);
+}
+
+.nav-label {
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+
+.nav-badge {
+    position: absolute;
+    top: -2px;
+    right: 6px;
+    min-width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent-rose);
+    color: white;
+    font-size: 0.6rem;
+    font-weight: 800;
+    border-radius: var(--radius-full);
+    padding: 0 4px;
+    animation: scaleIn 0.3s ease-out;
+}

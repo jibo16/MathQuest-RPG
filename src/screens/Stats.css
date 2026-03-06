@@ -1,0 +1,21 @@
+.stats-section {
+    margin-bottom: var(--space-2xl);
+}
+
+.chart-container {
+    padding: var(--space-lg);
+}
+
+.branch-accuracy-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.branch-accuracy-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+    font-size: 0.85rem;
+}

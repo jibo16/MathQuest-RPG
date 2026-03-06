@@ -1,0 +1,45 @@
+.achievements-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.achievement-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    opacity: 0.5;
+    transition: all var(--transition-base);
+}
+
+.achievement-unlocked {
+    opacity: 1;
+    border-color: rgba(251, 191, 36, 0.2);
+}
+
+.achievement-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.achievement-info {
+    flex: 1;
+}
+
+.achievement-name {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.achievement-desc {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.achievement-xp {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}

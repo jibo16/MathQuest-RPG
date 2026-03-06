@@ -1,0 +1,61 @@
+.map-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: var(--space-md);
+}
+
+.map-card {
+    cursor: pointer;
+    transition: all var(--transition-base);
+    border: 2px solid transparent;
+}
+
+.map-card:hover {
+    border-color: var(--branch-color);
+    transform: translateY(-4px);
+    box-shadow: 0 0 30px color-mix(in srgb, var(--branch-color) 15%, transparent);
+}
+
+.map-card-locked {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.map-card-locked:hover {
+    transform: none;
+    box-shadow: none;
+    border-color: transparent;
+}
+
+.map-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-sm);
+}
+
+.map-card-icon {
+    font-size: 2.2rem;
+}
+
+.map-card-name {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--branch-color);
+    margin-bottom: 4px;
+}
+
+.map-card-desc {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-md);
+}
+
+.map-card-stats {
+    display: flex;
+    gap: var(--space-md);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: var(--space-sm);
+}

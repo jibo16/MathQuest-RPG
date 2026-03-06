@@ -1,0 +1,86 @@
+.avatar-display {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.avatar-circle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    background: var(--gradient-cosmic);
+    border: 2px solid var(--border-light);
+    transition: transform var(--transition-bounce), box-shadow var(--transition-base);
+}
+
+.avatar-circle:hover {
+    transform: scale(1.05);
+    box-shadow: var(--glow-purple);
+}
+
+.avatar-framed {
+    border: 3px solid var(--accent-gold);
+    box-shadow: var(--glow-gold);
+}
+
+.avatar-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.avatar-name {
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.avatar-title {
+    font-size: 0.75rem;
+    color: var(--accent-purple-light);
+    font-weight: 500;
+}
+
+/* Sizes */
+.avatar-display-sm .avatar-circle {
+    width: 36px;
+    height: 36px;
+}
+
+.avatar-display-sm .avatar-emoji {
+    font-size: 1.2rem;
+}
+
+.avatar-display-sm .avatar-name {
+    font-size: 0.85rem;
+}
+
+.avatar-display-md .avatar-circle {
+    width: 56px;
+    height: 56px;
+}
+
+.avatar-display-md .avatar-emoji {
+    font-size: 1.8rem;
+}
+
+.avatar-display-lg .avatar-circle {
+    width: 90px;
+    height: 90px;
+}
+
+.avatar-display-lg .avatar-emoji {
+    font-size: 3rem;
+}
+
+.avatar-display-lg .avatar-name {
+    font-size: 1.2rem;
+}
+
+.avatar-display-xl .avatar-circle {
+    width: 120px;
+    height: 120px;
+}
+
+.avatar-display-xl .avatar-emoji {
+    font-size: 4rem;
+}

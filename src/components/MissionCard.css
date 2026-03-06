@@ -1,0 +1,69 @@
+.mission-card {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-base);
+}
+
+.mission-card:hover {
+    border-color: var(--border-light);
+    background: var(--bg-card-hover);
+}
+
+.mission-completed {
+    border-color: rgba(52, 211, 153, 0.3);
+}
+
+.mission-claimed {
+    opacity: 0.6;
+}
+
+.mission-icon {
+    font-size: 1.8rem;
+    flex-shrink: 0;
+}
+
+.mission-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.mission-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.mission-desc {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+}
+
+.mission-progress-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.mission-progress-text {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+    font-weight: 600;
+}
+
+.mission-reward {
+    flex-shrink: 0;
+}
+
+.mission-xp-label {
+    font-size: 0.75rem;
+    color: var(--accent-gold);
+    font-weight: 600;
+    white-space: nowrap;
+}

@@ -1,0 +1,45 @@
+.error-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.error-card {
+    border-left: 3px solid var(--err-color, var(--accent-rose));
+}
+
+.error-corrected {
+    opacity: 0.6;
+    border-left-color: var(--accent-emerald);
+}
+
+.error-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-sm);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.error-question {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    margin-bottom: var(--space-sm);
+}
+
+.error-answers {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-bottom: var(--space-md);
+    font-size: 0.85rem;
+}
+
+.error-wrong {
+    color: var(--accent-rose);
+}
+
+.error-correct {
+    color: var(--accent-emerald);
+}

@@ -1,0 +1,175 @@
+.exercise-page {
+    display: flex;
+    flex-direction: column;
+}
+
+.exercise-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    margin-bottom: var(--space-xl);
+    flex-wrap: wrap;
+}
+
+.exercise-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.exercise-card {
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
+    padding: var(--space-2xl);
+    transition: all var(--transition-base);
+}
+
+.exercise-correct {
+    border-color: rgba(52, 211, 153, 0.4) !important;
+    box-shadow: 0 0 30px rgba(52, 211, 153, 0.15);
+}
+
+.exercise-wrong {
+    border-color: rgba(251, 113, 133, 0.4) !important;
+    box-shadow: 0 0 30px rgba(251, 113, 133, 0.15);
+    animation: shake 0.4s ease-in-out;
+}
+
+.exercise-question {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+}
+
+.exercise-question h2 {
+    font-family: var(--font-display);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    line-height: 1.4;
+}
+
+.exercise-input-area {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    align-items: center;
+}
+
+.exercise-input {
+    width: 100%;
+    max-width: 300px;
+    padding: var(--space-md) var(--space-lg);
+    font-size: 1.5rem;
+    text-align: center;
+    border-radius: var(--radius-lg);
+    font-family: var(--font-display);
+}
+
+.exercise-actions {
+    display: flex;
+    gap: var(--space-md);
+    align-items: center;
+}
+
+.exercise-hint {
+    margin-top: var(--space-md);
+    padding: var(--space-md);
+    background: rgba(251, 191, 36, 0.08);
+    border: 1px solid rgba(251, 191, 36, 0.2);
+    border-radius: var(--radius-md);
+    color: var(--accent-gold);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.exercise-feedback {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-md);
+    margin-top: var(--space-xl);
+    padding: var(--space-lg);
+    border-radius: var(--radius-lg);
+}
+
+.feedback-correct {
+    background: rgba(52, 211, 153, 0.08);
+    color: var(--accent-emerald);
+}
+
+.feedback-wrong {
+    background: rgba(251, 113, 133, 0.08);
+    color: var(--accent-rose);
+}
+
+.feedback-icon {
+    animation: bounceIn 0.5s ease-out;
+}
+
+.feedback-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.feedback-message {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.feedback-xp {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 700;
+    color: var(--accent-gold);
+    animation: bounceIn 0.6s ease-out 0.2s both;
+}
+
+/* Branch Picker */
+.branch-picker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: var(--space-md);
+}
+
+.branch-picker-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-xl);
+    text-align: center;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all var(--transition-base);
+}
+
+.branch-picker-card:hover {
+    border-color: var(--branch-color);
+    box-shadow: 0 0 20px color-mix(in srgb, var(--branch-color) 20%, transparent);
+}
+
+.branch-picker-icon {
+    font-size: 2.5rem;
+    margin-bottom: var(--space-sm);
+}
+
+.branch-picker-name {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--branch-color);
+}
+
+.branch-picker-desc {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}

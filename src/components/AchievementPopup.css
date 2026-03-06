@@ -1,0 +1,70 @@
+.achievement-popup {
+    position: fixed;
+    top: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-lg);
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.9), rgba(6, 182, 212, 0.9));
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-lg);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 32px rgba(139, 92, 246, 0.4), 0 0 60px rgba(139, 92, 246, 0.15);
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    max-width: 440px;
+    width: 90%;
+}
+
+.achievement-popup-show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+.achievement-popup-hide {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-30px);
+    pointer-events: none;
+}
+
+.achievement-popup-icon {
+    font-size: 2.2rem;
+    animation: bounceIn 0.6s ease-out;
+}
+
+.achievement-popup-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.achievement-popup-label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.achievement-popup-title {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    font-weight: 700;
+    color: white;
+}
+
+.achievement-popup-desc {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.achievement-popup-xp {
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+    white-space: nowrap;
+    text-shadow: 0 0 8px rgba(251, 191, 36, 0.5);
+}

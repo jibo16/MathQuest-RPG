@@ -1,0 +1,119 @@
+.boss-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: var(--space-md);
+}
+
+.boss-card {
+    cursor: pointer;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: all var(--transition-base);
+}
+
+.boss-card:hover {
+    border-color: var(--boss-color);
+    transform: translateY(-4px);
+    box-shadow: 0 0 30px color-mix(in srgb, var(--boss-color) 20%, transparent);
+}
+
+.boss-defeated-card {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.boss-defeated-card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.boss-card-icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: var(--space-sm);
+}
+
+.boss-card-name {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--boss-color);
+}
+
+.boss-card-title {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: var(--space-sm);
+}
+
+.boss-card-desc {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-md);
+}
+
+.boss-card-stats {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: var(--space-sm);
+}
+
+.boss-card-reward {
+    font-weight: 700;
+    color: var(--accent-gold);
+    font-size: 0.85rem;
+}
+
+.boss-result {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+}
+
+.boss-fight-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-lg);
+}
+
+.boss-identity {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.boss-fight-icon {
+    font-size: 2.5rem;
+}
+
+.boss-fight-name {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--accent-rose);
+}
+
+.boss-timer {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.boss-hp-section {
+    margin-bottom: var(--space-xl);
+}
+
+.boss-hp-text {
+    display: block;
+    text-align: right;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 4px;
+}

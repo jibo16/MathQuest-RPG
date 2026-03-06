@@ -1,0 +1,108 @@
+.branch-tabs {
+    display: flex;
+    gap: var(--space-xs);
+    overflow-x: auto;
+    padding-bottom: var(--space-sm);
+    margin-bottom: var(--space-xl);
+    -webkit-overflow-scrolling: touch;
+}
+
+.branch-tab {
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-full);
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+    background: var(--bg-glass);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+    transition: all var(--transition-base);
+}
+
+.branch-tab:hover {
+    border-color: var(--tab-color);
+    color: var(--tab-color);
+}
+
+.branch-tab-active {
+    background: color-mix(in srgb, var(--tab-color) 15%, transparent) !important;
+    border-color: var(--tab-color) !important;
+    color: var(--tab-color) !important;
+}
+
+.skill-tree-container {
+    padding: var(--space-xl) 0;
+}
+
+.skill-tree-nodes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: var(--space-lg);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.skill-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-lg);
+    border-radius: var(--radius-lg);
+    background: var(--bg-card);
+    border: 2px solid var(--border-subtle);
+    transition: all var(--transition-base);
+    cursor: default;
+    opacity: 0.5;
+    text-align: center;
+}
+
+.skill-available {
+    opacity: 1;
+    cursor: pointer;
+    border-color: var(--node-color);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.skill-available:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px color-mix(in srgb, var(--node-color) 30%, transparent);
+}
+
+.skill-unlocked {
+    opacity: 1;
+    border-color: var(--node-color);
+    background: color-mix(in srgb, var(--node-color) 8%, var(--bg-card));
+}
+
+.skill-node-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.2rem;
+    background: var(--bg-tertiary);
+    border: 2px solid var(--border-light);
+    transition: all var(--transition-base);
+}
+
+.skill-unlocked .skill-node-circle {
+    background: var(--node-color);
+    border-color: var(--node-color);
+    color: white;
+}
+
+.skill-node-name {
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--text-primary);
+}
+
+.skill-node-desc {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+}

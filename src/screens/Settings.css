@@ -1,0 +1,24 @@
+.settings-group {
+    margin-bottom: var(--space-2xl);
+}
+
+.settings-links {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.settings-link {
+    padding: var(--space-md) var(--space-lg);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: all var(--transition-base);
+    width: 100%;
+}
+
+.settings-link:hover {
+    border-color: var(--accent-purple);
+    color: var(--accent-purple-light);
+}

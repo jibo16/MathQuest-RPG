@@ -1,0 +1,196 @@
+.onboarding {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-xl);
+    position: relative;
+    overflow: hidden;
+}
+
+.particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    width: var(--size);
+    height: var(--size);
+    background: var(--accent-purple);
+    border-radius: 50%;
+    left: var(--x);
+    bottom: -20px;
+    opacity: 0.3;
+    animation: particleRise var(--duration) var(--delay) ease-in-out infinite;
+}
+
+@keyframes particleRise {
+    0% {
+        transform: translateY(0) scale(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.4;
+    }
+
+    80% {
+        opacity: 0.2;
+    }
+
+    100% {
+        transform: translateY(-100vh) scale(1);
+        opacity: 0;
+    }
+}
+
+.onboarding-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-xl);
+    max-width: 400px;
+    width: 100%;
+    z-index: 1;
+    text-align: center;
+}
+
+.onboarding-logo {
+    font-size: 5rem;
+    animation: float 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 20px rgba(139, 92, 246, 0.5));
+}
+
+.onboarding-title {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 900;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.onboarding-subtitle {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+.onboarding-features {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    align-items: flex-start;
+}
+
+.feature-item {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    padding: var(--space-sm) var(--space-md);
+    background: var(--bg-glass);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    width: 100%;
+}
+
+.onboarding-step-title {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.onboarding-input {
+    width: 100%;
+    padding: var(--space-md) var(--space-lg);
+    font-size: 1.2rem;
+    text-align: center;
+    border-radius: var(--radius-lg);
+}
+
+.avatar-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-sm);
+    width: 100%;
+}
+
+.avatar-option {
+    font-size: 2.2rem;
+    padding: var(--space-md);
+    border-radius: var(--radius-lg);
+    background: var(--bg-glass);
+    border: 2px solid var(--border-subtle);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.avatar-option:hover {
+    background: var(--bg-glass-hover);
+    border-color: var(--border-light);
+    transform: scale(1.08);
+}
+
+.avatar-selected {
+    border-color: var(--accent-purple) !important;
+    background: rgba(139, 92, 246, 0.15) !important;
+    box-shadow: var(--glow-purple);
+    transform: scale(1.1);
+}
+
+.onboarding-preview {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-xl);
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-light);
+}
+
+.preview-avatar {
+    font-size: 2.5rem;
+}
+
+.preview-name {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.step-indicators {
+    display: flex;
+    gap: var(--space-sm);
+    margin-top: var(--space-xl);
+    z-index: 1;
+}
+
+.step-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--bg-tertiary);
+    transition: all var(--transition-base);
+}
+
+.step-dot-active {
+    background: var(--accent-purple);
+    box-shadow: var(--glow-purple);
+    width: 28px;
+    border-radius: 5px;
+}
+
+.step-dot-done {
+    background: var(--accent-emerald);
+}
+
+.btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
